@@ -90,3 +90,17 @@ input[type=range] { width: 100%; accent-color: var(--teal); }
   .approx { grid-column: 1 / -1; }
   canvas#region, canvas#portada { height: 240px; }
 }
+
+.jump-links { margin: 0 0 18px; gap: 8px; }
+.jump-links a {
+  background: #fff;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  font-weight: 650;
+}
+.jump-links a:hover { background: #e2f4ed; }
+.exercise [id] { scroll-margin-top: 16px; }
+.steps { display: grid; gap: 12px; }
+.steps li { padding: 0 12px 12px; border-bottom: 1px solid var(--border); }
+.steps li:last-child { border-bottom: 0; padding-bottom: 0; }
+.formula { overflow-wrap: anywhere; }

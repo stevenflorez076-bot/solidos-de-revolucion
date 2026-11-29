@@ -1,6 +1,6 @@
 const regiones = {
-  discos: { fin: 2, techo: 4, arriba: x => x ** 2, abajo: () => 0, eje: 'x' },
-  arandelas: { fin: 3, techo: 3, arriba: () => 2, abajo: () => 1, eje: 'x' },
+  discos: { fin: 3, techo: 3, arriba: x => Math.sqrt(x + 1), abajo: () => 0, eje: 'x' },
+  arandelas: { fin: 2, techo: 4, arriba: x => x + 2, abajo: () => 1, eje: 'x' },
   cascarones: { fin: 2, techo: 1.5, arriba: x => x ** 2 * (2 - x), abajo: () => 0, eje: 'y' },
 };
 
